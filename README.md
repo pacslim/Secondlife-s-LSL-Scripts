@@ -1,5 +1,7 @@
 # Second Life and OpenSim scripts
 
+![A small robot in front of a wooden house on a floating island](images/floating-house.jpg)
+
 Scripts and tools for Second Life and OpenSimulator.
 
 | Folder | What it is | Works in |
