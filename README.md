@@ -11,7 +11,12 @@ Scripts and tools for Second Life and OpenSimulator.
 Found a bug or tried something in-world? [Open an issue](https://github.com/pacslim/Secondlife-s-LSL-Scripts/issues).
 
 ## Licence
-No licence has been chosen yet. Use the tools freely; ask before you republish the code.
+Use, change and share it, also commercially, as long as you keep the credit.
+
+- **Code:** [MIT](LICENSE)
+- **Texts:** [CC BY 4.0](LICENSE-CC-BY). Credit: *Milscap, WSFM*
+
+**Not included:** the character Dawnix, and the five Heartlight characters in the [notecards](npc-chat/notecards). Use the notecards to try the script; ask before you use the characters elsewhere. The sources that the dataset notebooks download keep their own licences.
 
 ## Made by
 Milscap ([@RecognizesReal](https://x.com/RecognizesReal)) of Weird Science 'N Freakin' Magick (WSFM), with AI help. Part of the free tools shared with [The Fellowship of the Slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/).
