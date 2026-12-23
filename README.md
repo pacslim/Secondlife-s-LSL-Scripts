@@ -6,6 +6,7 @@ Scripts and tools for Second Life and OpenSimulator.
 
 | Folder | What it is | Works in |
 |---|---|---|
+| [slop-machine](slop-machine) | An object that gives picture ideas and opens the Fellowship toolkit | Second Life and OpenSim |
 | [npc-chat](npc-chat) | A character in a prim who chats through an AI on your own PC | Local OpenSim |
 | [dawnix-animesh](dawnix-animesh) | A Blender script that builds the Dawnix robot as an Animesh starter | Blender, for Second Life and OpenSim |
 | [lsl-dataset](lsl-dataset) | Notebooks that build and check a dataset for training an LSL coding assistant | Kaggle or Colab |
