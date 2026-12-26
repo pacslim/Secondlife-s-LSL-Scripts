@@ -13,6 +13,14 @@ Scripts and tools for Second Life and OpenSimulator.
 
 Found a bug or tried something in-world? [Open an issue](https://github.com/pacslim/Secondlife-s-LSL-Scripts/issues).
 
+## And now, a word from our sponsor: us
+
+[![Second Life and OpenSim scripts: a slime and a little robot in front of a wooden beach house](https://pacslim.github.io/fellowship-of-the-slop-toolkit/images/ad-second-life.jpg)](https://github.com/pacslim/Secondlife-s-LSL-Scripts)
+
+*Meet somebody new in your virtual world. They're made of wood and very polite.*
+
+More adverts, all for free things, are on [the toolkit of the Fellowship of the Slop](https://pacslim.github.io/fellowship-of-the-slop-toolkit/#ads).
+
 ## Licence
 Use, change and share it, also commercially, as long as you keep the credit.
 
